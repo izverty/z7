@@ -1,0 +1,14 @@
+D:\3 sem\z7\obj\Debug\net8.0\z7.GeneratedMSBuildEditorConfig.editorconfig
+D:\3 sem\z7\obj\Debug\net8.0\z7.AssemblyInfoInputs.cache
+D:\3 sem\z7\obj\Debug\net8.0\z7.AssemblyInfo.cs
+D:\3 sem\z7\obj\Debug\net8.0\z7.csproj.CoreCompileInputs.cache
+D:\3 sem\z7\bin\Debug\net8.0\z7.exe
+D:\3 sem\z7\bin\Debug\net8.0\z7.deps.json
+D:\3 sem\z7\bin\Debug\net8.0\z7.runtimeconfig.json
+D:\3 sem\z7\bin\Debug\net8.0\z7.dll
+D:\3 sem\z7\bin\Debug\net8.0\z7.pdb
+D:\3 sem\z7\obj\Debug\net8.0\z7.dll
+D:\3 sem\z7\obj\Debug\net8.0\refint\z7.dll
+D:\3 sem\z7\obj\Debug\net8.0\z7.pdb
+D:\3 sem\z7\obj\Debug\net8.0\z7.genruntimeconfig.cache
+D:\3 sem\z7\obj\Debug\net8.0\ref\z7.dll
